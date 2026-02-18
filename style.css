@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,700;1,500&family=Open+Sans:wght@400&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+.header-color {
+  background-color: #0c2b4e;
+  padding: 0 10%;
+}
+
+.name-logo {
+  color: #f6f4eb !important;
+}
+
+.navbar-nav .nav-link {
+  color: #f6f4eb !important;
+  margin-right: 10px;
+  font-family: "Open Sans", sans-serif;
+}
+
+.navbar-nav .nav-link.active {
+  background-color: #749bc2 !important;
+  color: #fff !important;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #749bc2 !important;
+}
+
+.navbar-toggler {
+  border: 1px solid #f6f4eb;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3 Dismal80%3Cpath stroke='rgba(246, 244, 235, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+.headings {
+  font-family: "Lora", serif;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.sub-headings {
+  font-family: "Lora", serif;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.paragraph {
+  font-family: "Open Sans", sans-serif;
+  line-height: 1.8;
+}
+
+.small-font {
+  font-size: 0.8rem;
+  text-align: justify;
+}
+
+.card-img-fixed {
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.card {
+  height: 100%;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  border-color: #749bc2;
+}
+
+#about {
+  height: 70vh;
+}
+
+#about > p {
+  width: 100%;
+  padding: 0 20px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.nav .ms-3 a {
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.nav .ms-3 a:hover svg {
+  fill: #0c2b4e !important;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 991px) {
+  .header-color {
+    padding: 0 20px;
+  }
+
+  .navbar-nav {
+    padding-bottom: 20px;
+  }
+}
